@@ -57,7 +57,8 @@
       "all": "الكل",
       "frontend": "الواجهات (Frontend)",
       "automation": "أتمتة الاختبارات",
-      "manualApi": "الاختبار اليدوي و API"
+      "manual": "الاختبار اليدوي",
+      "mobile": "اختبار الموبايل"
     },
     "liveStatus": "معاينة حية",
     "qaStatus": "فحص وضمان جودة",
@@ -85,14 +86,44 @@
         "tags": ["Java", "Selenium WebDriver", "TestNG", "Page Object Model", "Maven", "ExtentReports"]
       },
       {
-        "id": "gobus-testing-plan",
-        "category": "manualApi",
-        "title": "خطة فحص شامل وتدقيق الـ APIs لمنظومة حجز التذاكر (Go Bus)",
-        "description": "إعداد خطة اختبار متكاملة وفق منهجية STLC لتغطية دورة حجز التذاكر وتسجيل المستخدمين واختيار المقاعد. كتابة مصفوفة حالات اختبار دقيقة باستخدام تقنيات Boundary Value Analysis و Equivalence Partitioning، مع إجراء تدقيق وظيفي كامل للـ RESTful APIs عبر Postman والتحقق من صحة الاستجابات ومعالجة الأخطاء.",
-        "image": "/projects/manual-matrix.jpg",
+        "id": "swag-labs-manual",
+        "category": "manual",
+        "title": "الاختبار اليدوي وتوثيق الأخطاء لمنصة Swag Labs",
+        "description": "تعاونت مع فريق ضمان جودة لتصميم وتنفيذ حالات اختبار يدوية شاملة لمنصة Swag Labs، باستخدام تقنيات Equivalence Partitioning و Boundary Value Analysis لتغطية تسجيل الدخول، وترتيب المنتجات، وسلة المشتريات، وإتمام الطلب مع توثيق تقارير الأخطاء.",
+        "image": "/projects/swag-labs-manual.png",
         "liveUrl": "",
-        "githubUrl": "https://github.com/noureldeen-fn",
-        "tags": ["Manual Testing", "Postman", "REST APIs", "Test Case Design", "BVA", "Jira Bug Tracking"]
+        "githubUrl": "https://drive.google.com/drive/folders/1qxm-lXAAOLlZWBLRPanmAaNaIVbT-mxx",
+        "tags": ["Manual Testing", "Test Case Design", "BVA", "Equivalence Partitioning", "Bug Reporting", "STLC"]
+      },
+      {
+        "id": "novamart-manual",
+        "category": "manual",
+        "title": "الاختبار اليدوي الشامل لمنصة NovaMart",
+        "description": "تنفيذ اختبارات جودة يدوية متكاملة لمنصة التجارة الإلكترونية NovaMart ضمن فريق QA، شملت إعداد خطط الاختبار، وكتابة السيناريوهات ومصفوفة التتبع (RTM) لتغطية التسجيل، وتسجيل الدخول، والأقسام، وسلة المشتريات.",
+        "image": "/projects/novamart-manual.png",
+        "liveUrl": "",
+        "githubUrl": "https://github.com/mohamedesmael83/QA-Testing-Portfolio/tree/main/MANUAL_TESTING",
+        "tags": ["Manual Testing", "Test Plan", "Test Scenarios", "RTM", "Bug Tracking", "STLC"]
+      },
+      {
+        "id": "swag-labs-mobile",
+        "category": "mobile",
+        "title": "اختبار تطبيق الموبايل لمنصة Swag Labs",
+        "description": "إجراء اختبارات شاملة لتطبيق الموبايل الخاص بمنصة Swag Labs مع فريق ضمان الجودة، شملت فحص استجابة الواجهات، وتفاعلات اللمس، وإدارة الجلسات، ومسارات الشراء الأساسية عبر أجهزة الموبايل.",
+        "image": "/projects/swag-labs-mobile.png",
+        "liveUrl": "",
+        "githubUrl": "https://drive.google.com/drive/folders/1DQpF9_XSlpJxcIZMMjeWDQGPrP3pwkyY",
+        "tags": ["Mobile Testing", "UI/UX Validation", "Cross-Device", "Test Cases", "Bug Reporting", "Exploratory Testing"]
+      },
+      {
+        "id": "novamart-mobile",
+        "category": "mobile",
+        "title": "اختبار تطبيق الموبايل لمنصة NovaMart",
+        "description": "تنفيذ اختبارات متكاملة لتطبيق الموبايل الخاص بمنصة NovaMart بالتعاون مع فريق ضمان الجودة، لتغطية المسارات الوظيفية، والتنقل، وحالات الدفع الحدية، وتوثيق أخطاء تجربة الاستخدام.",
+        "image": "/projects/novamart-mobile.png",
+        "liveUrl": "",
+        "githubUrl": "https://github.com/mohamedesmael83/QA-Testing-Portfolio/tree/main/Mobile_App_Testing",
+        "tags": ["Mobile Testing", "Functional Testing", "Usability Testing", "Test Cases", "Bug Tracking", "Regression"]
       },
       {
         "id": "bode-real-estate",

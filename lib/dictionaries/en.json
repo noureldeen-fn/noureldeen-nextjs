@@ -57,7 +57,8 @@
       "all": "All",
       "frontend": "Frontend",
       "automation": "Test Automation",
-      "manualApi": "Manual & API"
+      "manual": "Manual Testing",
+      "mobile": "Mobile Testing"
     },
     "liveStatus": "Live",
     "qaStatus": "Test Architecture",
@@ -85,14 +86,44 @@
         "tags": ["Java", "Selenium WebDriver", "TestNG", "Page Object Model", "Maven", "ExtentReports"]
       },
       {
-        "id": "gobus-testing-plan",
-        "category": "manualApi",
-        "title": "Go Bus Transportation - Comprehensive Test Plan & API Audit",
-        "description": "Formulated a structured software test plan (STLC) covering booking lifecycles, user authentication, and seat allocation. Authored complete test case matrices using Boundary Value Analysis and Equivalence Partitioning. Conducted rigorous RESTful API functional testing in Postman, validating payload schemas, HTTP status codes, and edge-case error responses.",
-        "image": "/projects/manual-matrix.jpg",
+        "id": "swag-labs-manual",
+        "category": "manual",
+        "title": "Swag Labs — Manual Testing & Defect Tracking",
+        "description": "Collaborated with a QA team to design and execute comprehensive manual test cases for the Swag Labs e-commerce web application. Applied Equivalence Partitioning and Boundary Value Analysis to validate authentication, inventory sorting, cart behavior, and checkout flows, documenting detailed bug reports.",
+        "image": "/projects/swag-labs-manual.png",
         "liveUrl": "",
-        "githubUrl": "https://github.com/noureldeen-fn",
-        "tags": ["Manual Testing", "Postman", "REST APIs", "Test Case Design", "BVA", "Jira Bug Tracking"]
+        "githubUrl": "https://drive.google.com/drive/folders/1qxm-lXAAOLlZWBLRPanmAaNaIVbT-mxx",
+        "tags": ["Manual Testing", "Test Case Design", "BVA", "Equivalence Partitioning", "Bug Reporting", "STLC"]
+      },
+      {
+        "id": "novamart-manual",
+        "category": "manual",
+        "title": "NovaMart E-Commerce — Manual Testing Suite",
+        "description": "Executed end-to-end manual quality assurance for the NovaMart e-commerce platform alongside a QA team. Authored structured test plans, test scenarios, and traceability matrices covering registration, login, product categories, and cart workflows.",
+        "image": "/projects/novamart-manual.png",
+        "liveUrl": "",
+        "githubUrl": "https://github.com/mohamedesmael83/QA-Testing-Portfolio/tree/main/MANUAL_TESTING",
+        "tags": ["Manual Testing", "Test Plan", "Test Scenarios", "RTM", "Bug Tracking", "STLC"]
+      },
+      {
+        "id": "swag-labs-mobile",
+        "category": "mobile",
+        "title": "Swag Labs — Mobile App Testing",
+        "description": "Conducted thorough mobile application testing for Swag Labs with a QA team, validating UI responsiveness, touch interactions, session handling, and core shopping flows across mobile viewports and devices.",
+        "image": "/projects/swag-labs-mobile.png",
+        "liveUrl": "",
+        "githubUrl": "https://drive.google.com/drive/folders/1DQpF9_XSlpJxcIZMMjeWDQGPrP3pwkyY",
+        "tags": ["Mobile Testing", "UI/UX Validation", "Cross-Device", "Test Cases", "Bug Reporting", "Exploratory Testing"]
+      },
+      {
+        "id": "novamart-mobile",
+        "category": "mobile",
+        "title": "NovaMart — Mobile App Testing",
+        "description": "Performed comprehensive mobile app testing for NovaMart in collaboration with a QA team, covering functional flows, navigation, checkout edge cases, and mobile usability defect reporting.",
+        "image": "/projects/novamart-mobile.png",
+        "liveUrl": "",
+        "githubUrl": "https://github.com/mohamedesmael83/QA-Testing-Portfolio/tree/main/Mobile_App_Testing",
+        "tags": ["Mobile Testing", "Functional Testing", "Usability Testing", "Test Cases", "Bug Tracking", "Regression"]
       },
       {
         "id": "bode-real-estate",

@@ -54,8 +54,12 @@ export const ProjectsSection = ({ dict, lang = "en" }: ProjectsSectionProps) => 
         return isRTL ? "هندسة واجهات المستخدم" : "Frontend Engineering";
       case "automation":
         return isRTL ? "أتمتة الاختبارات" : "Automation Architecture";
-      case "manualApi":
-        return isRTL ? "الاختبار اليدوي وتدقيق الـ API" : "Manual & API Quality Assurance";
+      case "manual":
+        return isRTL ? "الاختبار اليدوي" : "Manual Quality Assurance";
+      case "mobile":
+        return isRTL ? "اختبار تطبيقات الموبايل" : "Mobile App Testing";
+      case "api":
+        return isRTL ? "تدقيق واختبار الـ API" : "API Quality Assurance";
       default:
         return category;
     }
@@ -67,6 +71,9 @@ export const ProjectsSection = ({ dict, lang = "en" }: ProjectsSectionProps) => 
     }
     if (currentProject?.category === "automation") {
       return isRTL ? "أتمتة الاختبارات" : "Automation Framework";
+    }
+    if (currentProject?.category === "mobile") {
+      return isRTL ? "اختبار الموبايل" : "Mobile QA";
     }
     return dict?.projects?.qaStatus || (isRTL ? "هندسة جودة" : "Test Architecture");
   };
@@ -95,7 +102,8 @@ export const ProjectsSection = ({ dict, lang = "en" }: ProjectsSectionProps) => 
           {[
             { id: "all", label: dict?.projects?.filters?.all || (isRTL ? "الكل" : "All") },
             { id: "automation", label: dict?.projects?.filters?.automation || (isRTL ? "أتمتة الاختبارات" : "Test Automation") },
-            { id: "manualApi", label: dict?.projects?.filters?.manualApi || (isRTL ? "الاختبار اليدوي و API" : "Manual & API") },
+            { id: "manual", label: dict?.projects?.filters?.manual || (isRTL ? "الاختبار اليدوي" : "Manual Testing") },
+            { id: "mobile", label: dict?.projects?.filters?.mobile || (isRTL ? "اختبار الموبايل" : "Mobile Testing") },
             { id: "frontend", label: dict?.projects?.filters?.frontend || (isRTL ? "الواجهات" : "Frontend") },
           ].map((tab) => {
             const isActive = activeCategory === tab.id;
@@ -198,18 +206,31 @@ export const ProjectsSection = ({ dict, lang = "en" }: ProjectsSectionProps) => 
 
                   {/* Actions & Tech Stack */}
                   <div className="space-y-4 pt-4 border-t border-surface-card-border">
-                    {/* Live Demo CTA (Only rendered when liveUrl exists) */}
-                    {currentProject.liveUrl && (
-                      <div>
-                        <a
-                          href={currentProject.liveUrl}
-                          target="_blank"
-                          rel="noreferrer"
-                          className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-brand-cta text-white text-xs font-semibold hover:bg-brand-cta-hover shadow-lg shadow-brand-cta/30 transition-all cursor-pointer"
-                        >
-                          <span>{dict?.projects?.liveDemo || (isRTL ? "معاينة مباشرة" : "Live Demo")}</span>
-                          <ExternalLink className="w-3.5 h-3.5" />
-                        </a>
+                    {/* Action CTAs (Live Demo & Repository) */}
+                    {(currentProject.liveUrl || currentProject.githubUrl) && (
+                      <div className="flex flex-wrap items-center gap-3">
+                        {currentProject.liveUrl && (
+                          <a
+                            href={currentProject.liveUrl}
+                            target="_blank"
+                            rel="noreferrer"
+                            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-brand-cta text-white text-xs font-semibold hover:bg-brand-cta-hover shadow-lg shadow-brand-cta/30 transition-all cursor-pointer"
+                          >
+                            <span>{dict?.projects?.liveDemo || (isRTL ? "معاينة مباشرة" : "Live Demo")}</span>
+                            <ExternalLink className="w-3.5 h-3.5" />
+                          </a>
+                        )}
+                        {currentProject.githubUrl && (
+                          <a
+                            href={currentProject.githubUrl}
+                            target="_blank"
+                            rel="noreferrer"
+                            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-surface-card border border-surface-card-border text-text-primary text-xs font-semibold hover:border-brand-cta hover:text-brand-cta transition-all cursor-pointer"
+                          >
+                            <span>{dict?.projects?.githubRepo || (isRTL ? "الكود المصدري" : "Repository")}</span>
+                            <ExternalLink className="w-3.5 h-3.5" />
+                          </a>
+                        )}
                       </div>
                     )}
 
