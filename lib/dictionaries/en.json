@@ -95,14 +95,14 @@
         "tags": ["Manual Testing", "Postman", "REST APIs", "Test Case Design", "BVA", "Jira Bug Tracking"]
       },
       {
-        "id": "portfolio-saas",
+        "id": "bode-real-estate",
         "category": "frontend",
-        "title": "Modern Cyber Portfolio & Engineering Showcase",
-        "description": "High-performance portfolio application built with Next.js (App Router) and Tailwind CSS, featuring strict SSG zero-runtime hydration principles, full RTL/LTR internationalization, and fluid hardware-accelerated animations. Scored 100% on Lighthouse performance, accessibility, and SEO metrics.",
+        "title": "BODE Real Estate Investment — Luxury Corporate Platform",
+        "description": "Designed and developed a modern, responsive corporate web platform for BODE Real Estate Investment, specializing in luxury administrative and commercial developments in New Cairo. Built with clean semantic HTML5, Tailwind CSS, and interactive JavaScript featuring dedicated Home, Our Vision, Properties showcase, and Contact flows optimized for performance and SEO.",
         "image": "",
-        "liveUrl": "https://www.noureldeen.me",
-        "githubUrl": "https://github.com/noureldeen-fn",
-        "tags": ["React.js", "Next.js", "TypeScript", "Tailwind CSS", "i18n", "Performance"]
+        "liveUrl": "https://www.bode-eg.com/",
+        "githubUrl": "",
+        "tags": ["HTML5", "Tailwind CSS", "JavaScript", "Responsive Design", "UI/UX", "SEO"]
       }
     ]
   },

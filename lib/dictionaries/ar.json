@@ -95,14 +95,14 @@
         "tags": ["Manual Testing", "Postman", "REST APIs", "Test Case Design", "BVA", "Jira Bug Tracking"]
       },
       {
-        "id": "portfolio-saas",
+        "id": "bode-real-estate",
         "category": "frontend",
-        "title": "الموقع الشخصي ومعرض الأعمال التفاعلي",
-        "description": "تطبيق ويب متطور مبني بتقنيات Next.js و Tailwind CSS، يطبق معايير التوليد الثابت (SSG) لتحقيق سرعة تحميل فورية، مع دعم كامل للغتين العربية والإنجليزية (RTL/LTR)، وتوافق تام مع أعلى معايير أداء الويب Core Web Vitals.",
+        "title": "منصة BODE للاستثمار العقاري الفاخر",
+        "description": "تصميم وتطوير موقع تعريفي وتجاري متكامل لشركة BODE للاستثمار العقاري المتخصصة في المشروعات الإدارية والتجارية الفاخرة بالقاهرة الجديدة. تم بناء الواجهة باستخدام HTML5 و Tailwind CSS و JavaScript بتصميم متجاوب بالكامل يشمل صفحات الرئيسية، الرؤية، معرض العقارات، والتواصل مع تحسين الأداء ومحركات البحث.",
         "image": "",
-        "liveUrl": "https://www.noureldeen.me",
-        "githubUrl": "https://github.com/noureldeen-fn",
-        "tags": ["React.js", "Next.js", "TypeScript", "Tailwind CSS", "i18n", "Performance"]
+        "liveUrl": "https://www.bode-eg.com/",
+        "githubUrl": "",
+        "tags": ["HTML5", "Tailwind CSS", "JavaScript", "Responsive Design", "UI/UX", "SEO"]
       }
     ]
   },
