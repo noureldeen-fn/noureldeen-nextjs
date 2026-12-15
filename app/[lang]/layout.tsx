@@ -6,6 +6,7 @@ import { getDictionary, Locale } from '@/lib/dictionaries';
 import { ThemeProvider } from '@/components/providers/ThemeProvider';
 import { Navbar } from '@/components/Navbar';
 import { Footer } from '@/components/Footer';
+import { PageLoader } from '@/components/PageLoader';
 
 const spaceGrotesk = Space_Grotesk({
   subsets: ['latin'],
@@ -159,6 +160,7 @@ export default async function RootLayout(
     <html lang={lang} dir={dir} className={fontVariables} suppressHydrationWarning>
       <body className="bg-bg-main text-text-primary antialiased selection:bg-brand-cta selection:text-white transition-colors duration-300">
         <ThemeProvider attribute="class" defaultTheme="dark" enableSystem={false} disableTransitionOnChange>
+          <PageLoader />
           <div className="flex flex-col min-h-screen">
             <Navbar lang={lang} dict={{ nav: dict.nav, theme: dict.theme, locale: dict.locale }} />
             <main className="flex-grow">{children}</main>
