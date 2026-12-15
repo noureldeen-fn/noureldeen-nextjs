@@ -178,3 +178,24 @@ a, button, [role="button"], input, select, textarea, .cursor-pointer {
 input[type="text"], input[type="email"], textarea, .select-text {
   cursor: text !important;
 }
+
+/* Scroll-to-Top Liquid Wave Animations */
+@keyframes scroll-wave-front {
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes scroll-wave-back {
+  100% {
+    transform: translateX(50%);
+  }
+}
+
+.scroll-water-wave-front {
+  animation: scroll-wave-front 0.7s infinite linear;
+}
+
+.scroll-water-wave-back {
+  animation: scroll-wave-back 1.4s infinite linear;
+}
