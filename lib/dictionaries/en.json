@@ -99,7 +99,7 @@
         "category": "frontend",
         "title": "BODE Real Estate Investment — Luxury Corporate Platform",
         "description": "Designed and developed a modern, responsive corporate web platform for BODE Real Estate Investment, specializing in luxury administrative and commercial developments in New Cairo. Built with clean semantic HTML5, Tailwind CSS, and interactive JavaScript featuring dedicated Home, Our Vision, Properties showcase, and Contact flows optimized for performance and SEO.",
-        "image": "",
+        "image": "/projects/bode-real-estate.png",
         "liveUrl": "https://www.bode-eg.com/",
         "githubUrl": "",
         "tags": ["HTML5", "Tailwind CSS", "JavaScript", "Responsive Design", "UI/UX", "SEO"]

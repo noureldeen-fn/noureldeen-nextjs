@@ -40,11 +40,13 @@ export const ProjectsSection = ({ dict, lang = "en" }: ProjectsSectionProps) => 
     setCurrentIndex((prev) => (prev === filteredProjects.length - 1 ? 0 : prev + 1));
   };
 
-  // Live screenshot via Microlink or local fallback
+  // Use local screenshot when available, otherwise live screenshot via Microlink or placeholder
   const isFrontendWithLiveUrl = currentProject?.category === "frontend" && Boolean(currentProject?.liveUrl);
-  const dynamicPreviewUrl = isFrontendWithLiveUrl
-    ? `https://api.microlink.io/?url=${encodeURIComponent(currentProject.liveUrl)}&screenshot=true&meta=false&embed=screenshot.url`
-    : currentProject?.image || "/projects/placeholder.jpg";
+  const dynamicPreviewUrl = currentProject?.image
+    ? currentProject.image
+    : isFrontendWithLiveUrl
+      ? `https://api.microlink.io/?url=${encodeURIComponent(currentProject.liveUrl)}&screenshot=true&meta=false&embed=screenshot.url`
+      : "/projects/placeholder.jpg";
 
   const getCategoryLabel = (category: string) => {
     switch (category) {
@@ -92,9 +94,9 @@ export const ProjectsSection = ({ dict, lang = "en" }: ProjectsSectionProps) => 
         <div className="flex flex-wrap items-center justify-center gap-2 sm:gap-3 mb-10">
           {[
             { id: "all", label: dict?.projects?.filters?.all || (isRTL ? "الكل" : "All") },
-            { id: "frontend", label: dict?.projects?.filters?.frontend || (isRTL ? "الواجهات" : "Frontend") },
             { id: "automation", label: dict?.projects?.filters?.automation || (isRTL ? "أتمتة الاختبارات" : "Test Automation") },
             { id: "manualApi", label: dict?.projects?.filters?.manualApi || (isRTL ? "الاختبار اليدوي و API" : "Manual & API") },
+            { id: "frontend", label: dict?.projects?.filters?.frontend || (isRTL ? "الواجهات" : "Frontend") },
           ].map((tab) => {
             const isActive = activeCategory === tab.id;
             return (

@@ -99,7 +99,7 @@
         "category": "frontend",
         "title": "منصة BODE للاستثمار العقاري الفاخر",
         "description": "تصميم وتطوير موقع تعريفي وتجاري متكامل لشركة BODE للاستثمار العقاري المتخصصة في المشروعات الإدارية والتجارية الفاخرة بالقاهرة الجديدة. تم بناء الواجهة باستخدام HTML5 و Tailwind CSS و JavaScript بتصميم متجاوب بالكامل يشمل صفحات الرئيسية، الرؤية، معرض العقارات، والتواصل مع تحسين الأداء ومحركات البحث.",
-        "image": "",
+        "image": "/projects/bode-real-estate.png",
         "liveUrl": "https://www.bode-eg.com/",
         "githubUrl": "",
         "tags": ["HTML5", "Tailwind CSS", "JavaScript", "Responsive Design", "UI/UX", "SEO"]
