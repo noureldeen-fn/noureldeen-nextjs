@@ -26,7 +26,7 @@
     "ctaContact": "Initiate Collaboration"
   },
   "about": {
-    "sectionTitle": "Bridging Quality Engineering with Modern Frontend Architecture",
+    "sectionTitle": "About Me",
     "leadParagraph": "Software Quality Control Engineer and SDET who combines structured verification methodologies with strong frontend development expertise in React.js. By understanding modern web applications from the source code up to the user interface, I design resilient automation frameworks, identify critical architectural bugs early, and build performant, accessible web components.",
     "pillars": {
       "sdet": {
@@ -52,7 +52,7 @@
     }
   },
   "projects": {
-    "sectionTitle": "Featured Engineering & Quality Works",
+    "sectionTitle": "Featured Projects",
     "filters": {
       "all": "All",
       "frontend": "Frontend",
@@ -139,7 +139,7 @@
   },
   "certificates": {
     "badge": "Credentials & Mastery",
-    "title": "Verified Architectural Certifications",
+    "title": "Certifications",
     "verify": "Verify Credential",
     "items": [
       {
@@ -182,9 +182,9 @@
   },
   "skills": {
     "badge": "Technical Arsenal",
-    "title": "Technical Arsenal & Core Stack",
-    "sectionTitle": "Technical Arsenal & Core Stack",
-    "sectionSubtitle": "Explore technologies, automation frameworks, and frontend libraries filtered by domain.",
+    "title": "Skills & Stack",
+    "sectionTitle": "Skills & Stack",
+    "sectionSubtitle": "Core technologies and testing tools.",
     "filters": {
       "all": "All",
       "languages": "Languages",
@@ -200,7 +200,7 @@
   },
   "experience": {
     "badge": "Career Path",
-    "title": "Leadership & Engineering Journey",
+    "title": "Experience",
     "timeline": [
       {
         "role": "Principal Frontend Architect",
@@ -226,7 +226,7 @@
     ]
   },
   "contact": {
-    "sectionTitle": "Let's Connect & Collaborate",
+    "sectionTitle": "Get in Touch",
     "directEmail": "Direct Email",
     "whatsapp": "WhatsApp Direct",
     "linkedin": "LinkedIn Profile",
