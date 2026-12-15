@@ -65,13 +65,23 @@
     "githubRepo": "Repository",
     "items": [
       {
-        "id": "practice-software-testing",
+        "id": "swag-labs-automation",
         "category": "automation",
-        "title": "E-Commerce Test Automation Framework",
-        "description": "Engineered a robust, end-to-end UI automation framework in Java for e-commerce platforms. Implemented the Page Object Model (POM) design pattern with Selenium WebDriver and TestNG to automate authentication, product search, cart operations, and checkout workflows. Features data-driven testing with parallel execution and automated ExtentReports.",
-        "image": "/projects/automation-pom.jpg",
+        "title": "Swag Labs — Selenium & TestNG Automation Suite",
+        "description": "Collaborated with a QA team to build an automated UI, integration, and end-to-end test suite for the Swag Labs e-commerce platform using Java, Selenium WebDriver, TestNG, and Maven. Covers authentication, inventory sorting, cart workflows, multi-persona checkout validation, and custom execution reporting.",
+        "image": "/projects/swag-labs-automation.png",
         "liveUrl": "",
-        "githubUrl": "https://github.com/noureldeen-fn",
+        "githubUrl": "https://github.com/Marwan-tamer17/Swag-Labs",
+        "tags": ["Java", "Selenium WebDriver", "TestNG", "Page Object Model", "Maven", "ExtentReports"]
+      },
+      {
+        "id": "novamart-automation",
+        "category": "automation",
+        "title": "NovaMart E-Commerce — Team Test Automation Suite",
+        "description": "Engineered as part of a collaborative QA team to automate end-to-end e-commerce flows for NovaMart using Java, Selenium WebDriver, TestNG, and Maven. Covers user registration, login, homepage validation, category browsing, and shopping cart operations with structured TestNG execution reports.",
+        "image": "/projects/novamart-automation.png",
+        "liveUrl": "",
+        "githubUrl": "https://github.com/mohamedesmael83/QA-Testing-Portfolio/tree/main/Automation",
         "tags": ["Java", "Selenium WebDriver", "TestNG", "Page Object Model", "Maven", "ExtentReports"]
       },
       {

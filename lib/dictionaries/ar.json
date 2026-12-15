@@ -65,13 +65,23 @@
     "githubRepo": "الكود المصدري",
     "items": [
       {
-        "id": "practice-software-testing",
+        "id": "swag-labs-automation",
         "category": "automation",
-        "title": "إطار عمل مؤتمت لاختبار منصة تجارة إلكترونية",
-        "description": "بناء وتطوير إطار عمل متكامل لأتمتة الاختبارات (UI Automation) بلغة Java لمنصات التجارة الإلكترونية. تم تطبيق نمط Page Object Model (POM) باستخدام Selenium WebDriver و TestNG لتغطية مسارات تسجيل الدخول، والبحث عن المنتجات، وسلة المشتريات، والدفع، مع دعم التشغيل المتوازي (Parallel Execution) وتقارير الاختبارات التلقائية.",
-        "image": "/projects/automation-pom.jpg",
+        "title": "منظومة أتمتة اختبارات متجر Swag Labs",
+        "description": "مشروع جماعي مع فريق ضمان جودة لبناء منظومة أتمتة اختبارات متكاملة (UI و Integration و E2E) لمنصة Swag Labs باستخدام Java و Selenium WebDriver و TestNG و Maven. يغطي اختبارات تسجيل الدخول، وترتيب المنتجات، وسلة المشتريات، وإتمام الطلب عبر سيناريوهات متعددة مع تقارير تنفيذ تلقائية.",
+        "image": "/projects/swag-labs-automation.png",
         "liveUrl": "",
-        "githubUrl": "https://github.com/noureldeen-fn",
+        "githubUrl": "https://github.com/Marwan-tamer17/Swag-Labs",
+        "tags": ["Java", "Selenium WebDriver", "TestNG", "Page Object Model", "Maven", "ExtentReports"]
+      },
+      {
+        "id": "novamart-automation",
+        "category": "automation",
+        "title": "منظومة أتمتة اختبارات منصة NovaMart للتجارة الإلكترونية",
+        "description": "مشروع أتمتة اختبارات متكامل تم تنفيذه مع فريق ضمان جودة لتغطية مسارات التجارة الإلكترونية في منصة NovaMart باستخدام Java و Selenium WebDriver و TestNG و Maven. يشمل اختبارات إنشاء الحساب، وتسجيل الدخول، والصفحة الرئيسية، والأقسام، وسلة المشتريات مع تقارير نتائج TestNG.",
+        "image": "/projects/novamart-automation.png",
+        "liveUrl": "",
+        "githubUrl": "https://github.com/mohamedesmael83/QA-Testing-Portfolio/tree/main/Automation",
         "tags": ["Java", "Selenium WebDriver", "TestNG", "Page Object Model", "Maven", "ExtentReports"]
       },
       {
