@@ -123,16 +123,6 @@ export const SkillsSection = ({ dict, lang = "en" }: SkillsSectionProps) => {
       category: "tools",
       icon: "/skills/docker.svg",
     },
-    {
-      name: "Linux",
-      category: "tools",
-      icon: "/skills/linux.svg",
-    },
-    {
-      name: "Bash",
-      category: "tools",
-      icon: "/skills/bash.svg",
-    },
   ];
 
   const filteredSkills =
