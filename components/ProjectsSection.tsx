@@ -227,7 +227,11 @@ export const ProjectsSection = ({ dict, lang = "en" }: ProjectsSectionProps) => 
                             rel="noreferrer"
                             className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-brand-cta text-white text-xs font-semibold hover:bg-brand-cta-hover shadow-lg shadow-brand-cta/30 transition-all cursor-pointer"
                           >
-                            <span>{dict?.projects?.githubRepo || (isRTL ? "الكود المصدري" : "Repository")}</span>
+                            <span>
+                              {currentProject.category === "manual" || currentProject.category === "mobile"
+                                ? (isRTL ? "عرض الملفات" : "View Files")
+                                : (dict?.projects?.githubRepo || (isRTL ? "الكود المصدري" : "Repository"))}
+                            </span>
                             <ExternalLink className="w-3.5 h-3.5" />
                           </a>
                         )}
