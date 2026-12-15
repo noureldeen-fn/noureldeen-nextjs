@@ -95,10 +95,10 @@ export const PageLoader = () => {
       {/* Brand Wordmark */}
       <div className="flex flex-col items-center gap-1.5 mb-5">
         <span className="font-heading text-lg sm:text-xl font-bold tracking-[0.28em] uppercase text-text-primary">
-          NOURELDEEN<span className="text-[#d01300]">.</span>
+          NOURELDEEN
         </span>
         <span className="font-mono text-[10px] sm:text-[11px] tracking-[0.22em] uppercase text-text-muted">
-          QA &bull; Automation &bull; Frontend
+          QC &bull; Automation &bull; Frontend
         </span>
       </div>
 
