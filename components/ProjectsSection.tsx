@@ -225,7 +225,7 @@ export const ProjectsSection = ({ dict, lang = "en" }: ProjectsSectionProps) => 
                             href={currentProject.githubUrl}
                             target="_blank"
                             rel="noreferrer"
-                            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-surface-card border border-surface-card-border text-text-primary text-xs font-semibold hover:border-brand-cta hover:text-brand-cta transition-all cursor-pointer"
+                            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-brand-cta text-white text-xs font-semibold hover:bg-brand-cta-hover shadow-lg shadow-brand-cta/30 transition-all cursor-pointer"
                           >
                             <span>{dict?.projects?.githubRepo || (isRTL ? "الكود المصدري" : "Repository")}</span>
                             <ExternalLink className="w-3.5 h-3.5" />
