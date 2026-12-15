@@ -73,14 +73,18 @@ export const ScrollToTop = () => {
       type="button"
       onClick={scrollToTop}
       aria-label="Scroll to top"
-      className={`fixed bottom-5 end-5 z-50 h-11 w-11 sm:h-[55px] sm:w-[55px] rounded-full bg-[#0f0f0f] border border-white/10 overflow-hidden shadow-xl shadow-[#d01300]/25 hover:-translate-y-[15%] active:scale-95 transition-all duration-300 cursor-pointer ${
+      className={`fixed bottom-5 end-5 z-50 h-11 w-11 sm:h-[55px] sm:w-[55px] rounded-full bg-white/30 dark:bg-black/30 backdrop-blur-md border border-black/15 dark:border-white/20 overflow-hidden shadow-[0_8px_30px_rgba(208,19,0,0.2),inset_0_1px_1px_rgba(255,255,255,0.45)] hover:-translate-y-[15%] active:scale-95 transition-all duration-300 cursor-pointer ${
         isVisible
           ? "opacity-100 translate-y-0 pointer-events-auto"
           : "opacity-0 translate-y-4 pointer-events-none"
       }`}
     >
       {/* Centered Up Arrow */}
-      <span className="absolute inset-0 z-10 flex items-center justify-center text-white">
+      <span
+        className={`absolute inset-0 z-10 flex items-center justify-center transition-colors duration-300 ${
+          scrollPercent >= 45 ? "text-white" : "text-text-primary"
+        }`}
+      >
         <ArrowUp className="w-5 h-5 stroke-[2.5]" />
       </span>
 
