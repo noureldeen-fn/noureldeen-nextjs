@@ -203,25 +203,32 @@
     "title": "Experience",
     "timeline": [
       {
-        "role": "Principal Frontend Architect",
-        "company": "Vanguard Cloud Technologies",
-        "period": "2023 — Present",
-        "description": "Leading global frontend strategy across 6 core product lines. Modernized legacy single-page apps into Next.js App Router architectures, slashing bundle sizes by 58% and elevating Core Web Vitals to the 99th percentile.",
-        "tags": ["Architecture", "Team Mentorship", "Next.js", "Performance"]
+        "role": "Software Tester Intern",
+        "company": "puresoft · Internship (On-site)",
+        "period": "Oct 2026 — Present",
+        "description": "Hands-on software quality assurance internship focusing on manual testing, mobile application testing, test case design, and structured bug reporting.",
+        "tags": ["Manual Testing", "Mobile Testing", "Test Cases", "Bug Reporting"]
       },
       {
-        "role": "Staff UI Engineer & Design System Lead",
-        "company": "Horizon Financial Solutions",
-        "period": "2020 — 2023",
-        "description": "Architected unified cross-platform design token pipeline from Figma to React/iOS/Android. Standardized accessibility (WCAG AAA) across consumer banking portals serving 4M+ daily users.",
-        "tags": ["Design Tokens", "Accessibility", "React", "State Machines"]
+        "role": "Software Tester Trainee",
+        "company": "Digital Egypt Pioneers Initiative - DEPI · Hybrid",
+        "period": "Jul 2026 — Present",
+        "description": "Executed end-to-end manual test cases, bug reports, and test automation deliverables during the DEPI Software Tester track and graduation project.",
+        "tags": ["Software Testing", "SDLC", "Test Automation", "Bug Reporting"]
       },
       {
-        "role": "Senior Frontend Developer",
-        "company": "Starlight Digital Labs",
-        "period": "2017 — 2020",
-        "description": "Delivered high-converting eCommerce web applications with dynamic internationalization (i18n), multi-currency support, and offline-first PWA capabilities.",
-        "tags": ["i18n & RTL", "TypeScript", "PWA", "GraphQL"]
+        "role": "MEAN Stack Developer Trainee",
+        "company": "National Telecommunication Institute (NTI) · On-site",
+        "period": "Jul 2026 — Present",
+        "description": "Completed intensive MEAN Stack web development training at NTI, building responsive user interfaces and full-stack web applications.",
+        "tags": ["HTML", "CSS", "JavaScript", "MEAN Stack"]
+      },
+      {
+        "role": "Trainee",
+        "company": "ITIDA Gigs · Remote",
+        "period": "Oct 2025 — Jan 2026",
+        "description": "Completed the ITIDA Gigs intensive freelance and front-end web development training program, delivering client-ready web interfaces and full-stack fundamentals.",
+        "tags": ["JavaScript", "Frontend", "Full-Stack Development", "Freelancing"]
       }
     ]
   },

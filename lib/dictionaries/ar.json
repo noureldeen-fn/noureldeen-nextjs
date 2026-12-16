@@ -203,25 +203,32 @@
     "title": "الخبرات",
     "timeline": [
       {
-        "role": "مهندس جودة برمجيات وتطوير واجهات",
-        "company": "Vanguard Cloud Technologies",
-        "period": "2023 — حتى الآن",
-        "description": "قيادة استراتيجيات فحص الجودة وتطوير الواجهات لـ 6 خطوط إنتاج رئيسية، وتحديث التطبيقات القديمة إلى بنية Next.js App Router مما قلص حجم الحزم بنسبة 58% ورفع مؤشرات الأداء والسرعة إلى أعلى المستويات.",
-        "tags": ["هندسة الجودة", "أتمتة الاختبارات", "Next.js", "تحسين الأداء"]
+        "role": "متدرب اختبار برمجيات (Software Tester Intern)",
+        "company": "puresoft · تدريب ميداني (On-site)",
+        "period": "أكتوبر 2026 — حتى الآن",
+        "description": "تدريب عملي في ضمان جودة البرمجيات يركز على الاختبار اليدوي (Manual Testing)، واختبار تطبيقات الموبايل، وتصميم حالات الاختبار وتوثيق الأخطاء.",
+        "tags": ["Manual Testing", "Mobile Testing", "Test Cases", "Bug Reporting"]
       },
       {
-        "role": "مهندس واجهات ونظم تصميم",
-        "company": "Horizon Financial Solutions",
-        "period": "2020 — 2023",
-        "description": "تطوير منظومة تصميم موحدة من Figma إلى React وتطبيقات الهواتف، وتطبيق أعلى معايير سهولة الوصول العالمية (WCAG AAA) لبوابات إلكترونية تخدم أكثر من 4 ملايين مستخدم يومياً.",
-        "tags": ["أنظمة التصميم", "سهولة الوصول", "React", "TypeScript"]
+        "role": "متدرب اختبار برمجيات (Software Tester Trainee)",
+        "company": "مبادرة رواد مصر الرقمية - DEPI · هجين (Hybrid)",
+        "period": "يوليو 2026 — حتى الآن",
+        "description": "تنفيذ حالات اختبار يدوية متكاملة، وتقارير أخطاء، ومخرجات أتمتة الاختبارات ضمن مسار Software Tester ومشروع التخرج في مبادرة DEPI.",
+        "tags": ["Software Testing", "SDLC", "Test Automation", "Bug Reporting"]
       },
       {
-        "role": "مطور واجهات أمامية",
-        "company": "Starlight Digital Labs",
-        "period": "2017 — 2020",
-        "description": "تطوير منصات تجارة إلكترونية متطورة تدعم تعدد اللغات والاتجاهات (RTL/LTR) والعملات المتعددة، مع ميزات العمل دون اتصال (PWA) وضمان التوافق التام عبر مختلف الأجهزة.",
-        "tags": ["دعم اللغات (RTL)", "TypeScript", "PWA", "GraphQL"]
+        "role": "متدرب تطوير ويب (MEAN Stack Developer Trainee)",
+        "company": "المعهد القومي للاتصالات (NTI) · حضوري (On-site)",
+        "period": "يوليو 2026 — حتى الآن",
+        "description": "تدريب مكثف في تطوير تطبيقات الويب بتقنيات MEAN Stack في المعهد القومي للاتصالات (NTI)، مع بناء واجهات مستخدم متجاوبة وتطبيقات متكاملة.",
+        "tags": ["HTML", "CSS", "JavaScript", "MEAN Stack"]
+      },
+      {
+        "role": "متدرب (Trainee)",
+        "company": "ITIDA Gigs · عن بُعد (Remote)",
+        "period": "أكتوبر 2025 — يناير 2026",
+        "description": "إتمام البرنامج التدريبي المكثف للعمل الحر وتطوير واجهات الويب الأمامية من ITIDA Gigs، وتنفيذ واجهات ويب احترافية وأساسيات التطوير المتكامل.",
+        "tags": ["JavaScript", "Frontend", "Full-Stack Development", "Freelancing"]
       }
     ]
   },
