@@ -68,7 +68,7 @@ export const CertificatesSection = ({ lang = "en", dict }: CertificatesSectionPr
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
                 
                 {/* Side 1: Certificate Preview Container */}
-                <div className="lg:col-span-6 relative w-full aspect-[16/11] sm:aspect-[16/10] rounded-2xl overflow-hidden bg-surface-card border border-surface-card-border flex items-center justify-center shadow-inner group">
+                <div className="lg:col-span-6 relative w-full aspect-[4/3] rounded-2xl overflow-hidden bg-surface-card border border-surface-card-border flex items-center justify-center shadow-inner group">
                   {/* Floating Specialization Badge */}
                   <div className="absolute top-3 end-3 z-20 flex items-center gap-2 px-3 py-1 rounded-full bg-black/75 backdrop-blur-md border border-white/15 text-[11px] font-medium text-white shadow-lg">
                     <Award className="w-3.5 h-3.5 text-brand-cta" />
@@ -76,14 +76,14 @@ export const CertificatesSection = ({ lang = "en", dict }: CertificatesSectionPr
                   </div>
 
                   {currentCert.image ? (
-                    <div className="relative w-full h-full p-2 bg-black/40">
+                    <div className="relative w-full h-full bg-surface-card">
                       <Image
                         key={currentCert.id}
                         src={currentCert.image}
                         alt={currentCert.title}
                         fill
                         sizes="(max-width: 1024px) 100vw, 520px"
-                        className="object-contain rounded-xl transition-transform duration-300 group-hover:scale-[1.02]"
+                        className="object-cover object-center rounded-2xl transition-transform duration-300 group-hover:scale-[1.02]"
                       />
                     </div>
                   ) : (
