@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
+import Image from "next/image";
 import { ChevronLeft, ChevronRight, ExternalLink, ShieldCheck, Award, Calendar, Hash } from "lucide-react";
 
 interface CertificateItem {
@@ -67,35 +68,48 @@ export const CertificatesSection = ({ lang = "en", dict }: CertificatesSectionPr
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
                 
                 {/* Side 1: Certificate Preview Container */}
-                <div className="lg:col-span-6 relative w-full aspect-[16/10] rounded-2xl overflow-hidden bg-surface-card border border-surface-card-border flex flex-col items-center justify-center p-6 shadow-inner group">
+                <div className="lg:col-span-6 relative w-full aspect-[16/11] sm:aspect-[16/10] rounded-2xl overflow-hidden bg-surface-card border border-surface-card-border flex items-center justify-center shadow-inner group">
                   {/* Floating Specialization Badge */}
                   <div className="absolute top-3 end-3 z-20 flex items-center gap-2 px-3 py-1 rounded-full bg-black/75 backdrop-blur-md border border-white/15 text-[11px] font-medium text-white shadow-lg">
                     <Award className="w-3.5 h-3.5 text-brand-cta" />
                     <span>{currentCert.specialization}</span>
                   </div>
 
-                  {/* Cyber Credential Visual Seal */}
-                  <div className="relative flex flex-col items-center text-center">
-                    <div className="relative mb-3 flex items-center justify-center">
-                      <div className="absolute inset-0 rounded-full [background:radial-gradient(circle,rgba(215,12,9,0.25)_0%,transparent_70%)]" />
-                      <div className="relative w-16 h-16 sm:w-20 sm:h-20 rounded-2xl bg-surface-card border border-brand-cta/40 flex items-center justify-center shadow-lg group-hover:scale-105 transition-transform duration-300">
-                        <ShieldCheck className="w-9 h-9 sm:w-11 sm:h-11 text-brand-cta" />
+                  {currentCert.image ? (
+                    <div className="relative w-full h-full p-2 bg-black/40">
+                      <Image
+                        key={currentCert.id}
+                        src={currentCert.image}
+                        alt={currentCert.title}
+                        fill
+                        sizes="(max-width: 1024px) 100vw, 520px"
+                        className="object-contain rounded-xl transition-transform duration-300 group-hover:scale-[1.02]"
+                      />
+                    </div>
+                  ) : (
+                    /* Cyber Credential Visual Seal Fallback */
+                    <div className="relative flex flex-col items-center text-center p-6">
+                      <div className="relative mb-3 flex items-center justify-center">
+                        <div className="absolute inset-0 rounded-full [background:radial-gradient(circle,rgba(215,12,9,0.25)_0%,transparent_70%)]" />
+                        <div className="relative w-16 h-16 sm:w-20 sm:h-20 rounded-2xl bg-surface-card border border-brand-cta/40 flex items-center justify-center shadow-lg group-hover:scale-105 transition-transform duration-300">
+                          <ShieldCheck className="w-9 h-9 sm:w-11 sm:h-11 text-brand-cta" />
+                        </div>
+                      </div>
+
+                      <p className="font-heading rtl:font-arabic text-base sm:text-lg font-bold text-text-primary max-w-xs mb-1 line-clamp-2">
+                        {currentCert.title}
+                      </p>
+
+                      <span className="text-xs text-text-muted font-mono">
+                        {currentCert.issuer}
+                      </span>
+
+                      <div className="mt-3 inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-[11px] font-mono text-emerald-600 dark:text-emerald-400">
+                        <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-ping" />
+                        <span>{isRTL ? "اعتماد رسمي موثق" : "Officially Verified Credential"}</span>
                       </div>
                     </div>
-
-                    <p className="font-heading rtl:font-arabic text-base sm:text-lg font-bold text-text-primary max-w-xs mb-1 line-clamp-2">
-                      {currentCert.title}
-                    </p>
-
-                    <span className="text-xs text-text-muted font-mono">
-                      {currentCert.issuer}
-                    </span>
-
-                    <div className="mt-3 inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-[11px] font-mono text-emerald-600 dark:text-emerald-400">
-                      <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-ping" />
-                      <span>{isRTL ? "اعتماد رسمي موثق" : "Officially Verified Credential"}</span>
-                    </div>
-                  </div>
+                  )}
                 </div>
 
                 {/* Side 2: Certificate Breakdown */}
@@ -137,16 +151,23 @@ export const CertificatesSection = ({ lang = "en", dict }: CertificatesSectionPr
 
                   {/* Actions & Verification */}
                   <div className="pt-4 border-t border-surface-card-border flex items-center justify-between">
-                    <a
-                      href={currentCert.link && currentCert.link !== '#' ? currentCert.link : 'https://www.linkedin.com/in/noureldeen-zayan'}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-brand-cta text-white text-xs font-semibold hover:bg-brand-cta-hover shadow-lg shadow-brand-cta/30 transition-all cursor-pointer"
-                    >
-                      <ShieldCheck className="w-4 h-4" />
-                      <span>{dict?.certificates?.verify || (isRTL ? "التحقق من الشهادة" : "Verify Credential")}</span>
-                      <ExternalLink className="w-3.5 h-3.5" />
-                    </a>
+                    {currentCert.link && currentCert.link !== '#' && currentCert.link.trim() !== '' ? (
+                      <a
+                        href={currentCert.link}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-brand-cta text-white text-xs font-semibold hover:bg-brand-cta-hover shadow-lg shadow-brand-cta/30 transition-all cursor-pointer"
+                      >
+                        <ShieldCheck className="w-4 h-4" />
+                        <span>{dict?.certificates?.verify || (isRTL ? "التحقق من الشهادة" : "Verify Credential")}</span>
+                        <ExternalLink className="w-3.5 h-3.5" />
+                      </a>
+                    ) : (
+                      <div className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-500/10 border border-emerald-500/20 text-xs font-mono text-emerald-600 dark:text-emerald-400">
+                        <ShieldCheck className="w-4 h-4" />
+                        <span>{isRTL ? "شهادة رسمية موثقة" : "Verified Credential"}</span>
+                      </div>
+                    )}
 
                     <span className="text-xs font-mono text-text-muted">
                       {String(currentIndex + 1).padStart(2, "0")} / {String(items.length).padStart(2, "0")}

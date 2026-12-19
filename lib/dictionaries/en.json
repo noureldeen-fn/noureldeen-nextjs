@@ -144,39 +144,63 @@
     "items": [
       {
         "id": "cert-1",
-        "title": "AWS Certified Solutions Architect",
-        "issuer": "Amazon Web Services",
-        "specialization": "Cloud & Edge Systems",
-        "date": "Issued Oct 2024",
-        "credentialId": "AWS-SA-98241",
-        "link": "https://aws.amazon.com/verification"
+        "title": "Front-End React Training",
+        "issuer": "TechMaster Academy",
+        "specialization": "React.js & Front-End Development",
+        "date": "June - September 2026",
+        "credentialId": "TMA-REACT-2026",
+        "link": "",
+        "image": "/certificates/techmaster-react.jpg"
       },
       {
         "id": "cert-2",
-        "title": "Meta Frontend Architecture Specialization",
-        "issuer": "Meta Architecture Council",
-        "specialization": "React & Performance",
-        "date": "Issued Jan 2024",
-        "credentialId": "META-FE-77401",
-        "link": "https://www.credly.com/organizations/meta/badges"
+        "title": "Advanced JavaScript",
+        "issuer": "Almdrasa (المدرسة)",
+        "specialization": "Modern ECMAScript & Asynchronous JS",
+        "date": "2026",
+        "credentialId": "73557D5369-73555FB5C6-14AB72AE7",
+        "link": "",
+        "image": "/certificates/almdrasa-advanced-js.jpg"
       },
       {
         "id": "cert-3",
-        "title": "Google Web Performance Master",
-        "issuer": "Google Chrome Engineering",
-        "specialization": "Core Web Vitals & CWV",
-        "date": "Issued Nov 2023",
-        "credentialId": "GCP-CWV-55190",
-        "link": "https://www.credly.com/organizations/google/badges"
+        "title": "Financial Technology (FinTech) Innovations",
+        "issuer": "University of Michigan (Coursera)",
+        "specialization": "Payment Tech, Blockchain & AI in Finance",
+        "date": "May 18, 2026",
+        "credentialId": "S4VSJRNX9QCK",
+        "link": "https://coursera.org/verify/specialization/S4VSJRNX9QCK",
+        "image": "/certificates/umich-fintech-coursera.jpg"
       },
       {
         "id": "cert-4",
-        "title": "W3C Accessibility Expert (WCAG AAA)",
-        "issuer": "WAI Accessibility Initiative",
-        "specialization": "A11y & Inclusive Design",
-        "date": "Issued Aug 2023",
-        "credentialId": "W3C-A11Y-33102",
-        "link": "https://www.w3.org/WAI/standards-guidelines/wcag/"
+        "title": "Introduction to Generative AI - Art of the Possible",
+        "issuer": "AWS Training & Certification",
+        "specialization": "Generative AI Fundamentals & Cloud AI",
+        "date": "April 08, 2026",
+        "credentialId": "AWS-GENAI-2026",
+        "link": "",
+        "image": "/certificates/aws-generative-ai.jpg"
+      },
+      {
+        "id": "cert-5",
+        "title": "Generative AI in Banking & Finance",
+        "issuer": "Commercial International Bank (CIB)",
+        "specialization": "GenAI Principles & Applied Banking Practices",
+        "date": "July 2026",
+        "credentialId": "CIB-SUMMER-2026",
+        "link": "",
+        "image": "/certificates/cib-generative-ai.jpg"
+      },
+      {
+        "id": "cert-6",
+        "title": "Freelance Training Program (3 Months)",
+        "issuer": "ITIDA Gigs & eyouth",
+        "specialization": "Professional Freelancing & Technical Delivery",
+        "date": "2026",
+        "credentialId": "ITIDA-GIGS-2026",
+        "link": "",
+        "image": "/certificates/itida-gigs-freelance.jpg"
       }
     ]
   },

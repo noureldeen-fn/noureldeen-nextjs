@@ -144,39 +144,63 @@
     "items": [
       {
         "id": "cert-1",
-        "title": "مهندس حلول معتمد من AWS (Solutions Architect)",
-        "issuer": "أمازون لخدمات الويب (AWS)",
-        "specialization": "الحوسبة السحابية والأنظمة الموزعة",
-        "date": "أكتوبر 2024",
-        "credentialId": "AWS-SA-98241",
-        "link": "https://aws.amazon.com/verification"
+        "title": "تدريب تطوير الواجهات الأمامية بتقنية React",
+        "issuer": "أكاديمية TechMaster",
+        "specialization": "تطوير تطبيقات الويب وواجهات React.js المتقدمة",
+        "date": "يونيو - سبتمبر 2026",
+        "credentialId": "TMA-REACT-2026",
+        "link": "",
+        "image": "/certificates/techmaster-react.jpg"
       },
       {
         "id": "cert-2",
-        "title": "شهادة التخصص في تطوير الواجهات من Meta",
-        "issuer": "شركة Meta العالمية",
-        "specialization": "تطبيقات React المتقدمة وهندسة الواجهات",
-        "date": "يناير 2024",
-        "credentialId": "META-FE-77401",
-        "link": "https://www.credly.com/organizations/meta/badges"
+        "title": "شهادة إتمام مسار JavaScript المتقدم (Advanced JS)",
+        "issuer": "منصة المدرسة (Almdrasa)",
+        "specialization": "معايير ECMAScript الحديثة والبرمجة غير المتزامنة",
+        "date": "2026",
+        "credentialId": "73557D5369-73555FB5C6-14AB72AE7",
+        "link": "",
+        "image": "/certificates/almdrasa-advanced-js.jpg"
       },
       {
         "id": "cert-3",
-        "title": "اعتماد تحسين أداء الويب من Google",
-        "issuer": "فريق هندسة Google Chrome",
-        "specialization": "مؤشرات الأداء Core Web Vitals وتجربة الاستخدام",
-        "date": "نوفمبر 2023",
-        "credentialId": "GCP-CWV-55190",
-        "link": "https://www.credly.com/organizations/google/badges"
+        "title": "تخصص ابتكارات التكنولوجيا المالية (FinTech Innovations)",
+        "issuer": "جامعة ميشيغان (University of Michigan - Coursera)",
+        "specialization": "تكنولوجيا المدفوعات والـ Blockchain والذكاء الاصطناعي في المالية",
+        "date": "18 مايو 2026",
+        "credentialId": "S4VSJRNX9QCK",
+        "link": "https://coursera.org/verify/specialization/S4VSJRNX9QCK",
+        "image": "/certificates/umich-fintech-coursera.jpg"
       },
       {
         "id": "cert-4",
-        "title": "شهادة معايير سهولة الوصول الرقمي W3C (WCAG)",
-        "issuer": "مبادرة W3C WAI العالمية",
-        "specialization": "إمكانية الوصول الرقمي والتصميم الشامل",
-        "date": "أغسطس 2023",
-        "credentialId": "W3C-A11Y-33102",
-        "link": "https://www.w3.org/WAI/standards-guidelines/wcag/"
+        "title": "مقدمة في الذكاء الاصطناعي التوليدي (Art of the Possible)",
+        "issuer": "AWS للتدريب والشهادات (Amazon Web Services)",
+        "specialization": "أساسيات الذكاء الاصطناعي التوليدي والحوسبة السحابية",
+        "date": "08 أبريل 2026",
+        "credentialId": "AWS-GENAI-2026",
+        "link": "",
+        "image": "/certificates/aws-generative-ai.jpg"
+      },
+      {
+        "id": "cert-5",
+        "title": "الذكاء الاصطناعي التوليدي في القطاع المصرفي",
+        "issuer": "البنك التجاري الدولي (CIB)",
+        "specialization": "مفاهيم وممارسات Generative AI في التدريب الصيفي للبنك",
+        "date": "يوليو 2026",
+        "credentialId": "CIB-SUMMER-2026",
+        "link": "",
+        "image": "/certificates/cib-generative-ai.jpg"
+      },
+      {
+        "id": "cert-6",
+        "title": "برنامج التدريب على العمل الحر الاحترافي (3 أشهر)",
+        "issuer": "هيئة إيتيدا (ITIDA Gigs) بالشراكة مع eyouth",
+        "specialization": "مهارات العمل الحر الاحترافي وتسليم المشروعات البرمجية",
+        "date": "2026",
+        "credentialId": "ITIDA-GIGS-2026",
+        "link": "",
+        "image": "/certificates/itida-gigs-freelance.jpg"
       }
     ]
   },
