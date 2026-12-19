@@ -144,6 +144,16 @@
     "items": [
       {
         "id": "cert-1",
+        "title": "برنامج التدريب على العمل الحر الاحترافي (3 أشهر)",
+        "issuer": "هيئة إيتيدا (ITIDA Gigs) بالشراكة مع eyouth",
+        "specialization": "مهارات العمل الحر الاحترافي وتسليم المشروعات البرمجية",
+        "date": "2026",
+        "credentialId": "ITIDA-GIGS-2026",
+        "link": "",
+        "image": "/certificates/itida-gigs-freelance.jpg"
+      },
+      {
+        "id": "cert-2",
         "title": "تدريب تطوير الواجهات الأمامية بتقنية React",
         "issuer": "أكاديمية TechMaster",
         "specialization": "تطوير تطبيقات الويب وواجهات React.js المتقدمة",
@@ -153,7 +163,7 @@
         "image": "/certificates/techmaster-react.jpg"
       },
       {
-        "id": "cert-2",
+        "id": "cert-3",
         "title": "شهادة إتمام مسار JavaScript المتقدم (Advanced JS)",
         "issuer": "منصة المدرسة (Almdrasa)",
         "specialization": "معايير ECMAScript الحديثة والبرمجة غير المتزامنة",
@@ -163,7 +173,7 @@
         "image": "/certificates/almdrasa-advanced-js.jpg"
       },
       {
-        "id": "cert-3",
+        "id": "cert-4",
         "title": "تخصص ابتكارات التكنولوجيا المالية (FinTech Innovations)",
         "issuer": "جامعة ميشيغان (University of Michigan - Coursera)",
         "specialization": "تكنولوجيا المدفوعات والـ Blockchain والذكاء الاصطناعي في المالية",
@@ -173,7 +183,7 @@
         "image": "/certificates/umich-fintech-coursera.jpg"
       },
       {
-        "id": "cert-4",
+        "id": "cert-5",
         "title": "مقدمة في الذكاء الاصطناعي التوليدي (Art of the Possible)",
         "issuer": "AWS للتدريب والشهادات (Amazon Web Services)",
         "specialization": "أساسيات الذكاء الاصطناعي التوليدي والحوسبة السحابية",
@@ -183,7 +193,7 @@
         "image": "/certificates/aws-generative-ai.jpg"
       },
       {
-        "id": "cert-5",
+        "id": "cert-6",
         "title": "الذكاء الاصطناعي التوليدي في القطاع المصرفي",
         "issuer": "البنك التجاري الدولي (CIB)",
         "specialization": "مفاهيم وممارسات Generative AI في التدريب الصيفي للبنك",
@@ -191,16 +201,6 @@
         "credentialId": "CIB-SUMMER-2026",
         "link": "",
         "image": "/certificates/cib-generative-ai.jpg"
-      },
-      {
-        "id": "cert-6",
-        "title": "برنامج التدريب على العمل الحر الاحترافي (3 أشهر)",
-        "issuer": "هيئة إيتيدا (ITIDA Gigs) بالشراكة مع eyouth",
-        "specialization": "مهارات العمل الحر الاحترافي وتسليم المشروعات البرمجية",
-        "date": "2026",
-        "credentialId": "ITIDA-GIGS-2026",
-        "link": "",
-        "image": "/certificates/itida-gigs-freelance.jpg"
       }
     ]
   },

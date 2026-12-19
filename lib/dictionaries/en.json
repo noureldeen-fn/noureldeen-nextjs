@@ -144,6 +144,16 @@
     "items": [
       {
         "id": "cert-1",
+        "title": "Freelance Training Program (3 Months)",
+        "issuer": "ITIDA Gigs & eyouth",
+        "specialization": "Professional Freelancing & Technical Delivery",
+        "date": "2026",
+        "credentialId": "ITIDA-GIGS-2026",
+        "link": "",
+        "image": "/certificates/itida-gigs-freelance.jpg"
+      },
+      {
+        "id": "cert-2",
         "title": "Front-End React Training",
         "issuer": "TechMaster Academy",
         "specialization": "React.js & Front-End Development",
@@ -153,7 +163,7 @@
         "image": "/certificates/techmaster-react.jpg"
       },
       {
-        "id": "cert-2",
+        "id": "cert-3",
         "title": "Advanced JavaScript",
         "issuer": "Almdrasa (المدرسة)",
         "specialization": "Modern ECMAScript & Asynchronous JS",
@@ -163,7 +173,7 @@
         "image": "/certificates/almdrasa-advanced-js.jpg"
       },
       {
-        "id": "cert-3",
+        "id": "cert-4",
         "title": "Financial Technology (FinTech) Innovations",
         "issuer": "University of Michigan (Coursera)",
         "specialization": "Payment Tech, Blockchain & AI in Finance",
@@ -173,7 +183,7 @@
         "image": "/certificates/umich-fintech-coursera.jpg"
       },
       {
-        "id": "cert-4",
+        "id": "cert-5",
         "title": "Introduction to Generative AI - Art of the Possible",
         "issuer": "AWS Training & Certification",
         "specialization": "Generative AI Fundamentals & Cloud AI",
@@ -183,7 +193,7 @@
         "image": "/certificates/aws-generative-ai.jpg"
       },
       {
-        "id": "cert-5",
+        "id": "cert-6",
         "title": "Generative AI in Banking & Finance",
         "issuer": "Commercial International Bank (CIB)",
         "specialization": "GenAI Principles & Applied Banking Practices",
@@ -191,16 +201,6 @@
         "credentialId": "CIB-SUMMER-2026",
         "link": "",
         "image": "/certificates/cib-generative-ai.jpg"
-      },
-      {
-        "id": "cert-6",
-        "title": "Freelance Training Program (3 Months)",
-        "issuer": "ITIDA Gigs & eyouth",
-        "specialization": "Professional Freelancing & Technical Delivery",
-        "date": "2026",
-        "credentialId": "ITIDA-GIGS-2026",
-        "link": "",
-        "image": "/certificates/itida-gigs-freelance.jpg"
       }
     ]
   },
